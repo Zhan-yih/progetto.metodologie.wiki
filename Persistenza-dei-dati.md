@@ -34,25 +34,6 @@ Nel file XML ogni consumabile è scritto con un tipo. Questa classe traduce il t
 
 ## Struttura del file
 Il documento ha come radice l'elemento partita e contiene quattro parti:
-```xml
-<partita stanzaCorrente="...">
-  <soldato nome="..." punti="..." armaEquipaggiata="...">
-    <armi> ... </armi>
-    <consumabili> ... </consumabili>
-  </soldato>
-  <esplorate> ... </esplorate>
-  <mappa>
-    <stanza nome="..." descrizione="...">
-      <armi> ... </armi>
-      <consumabili> ... </consumabili>
-      <ostaggi> ... </ostaggi>
-      <nemico nome="..." punti="..." puntiMax="..." stordito="..." turniAccecato="...">
-        <arma ... />
-      </nemico>
-    </stanza>
-  </mappa>
-</partita>
-```
 * soldato: nome, punti vita, armi, consumabili e indice dell'arma equipaggiata;
 * esplorate: le stanze già visitate;
 * stanzaCorrente: la stanza in cui si trova il soldato
