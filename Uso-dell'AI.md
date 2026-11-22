@@ -1,5 +1,5 @@
 # USO DELL'AI
-Durante lo sviluppo del progetto sono stati utilizzati i strumenti di intelligenza artificiale principalmente come supporto allo studio, alla revisione del codice e alla risoluzione dei problemi incontrati.
+Durante lo sviluppo del progetto sono stati utilizzati gli strumenti di intelligenza artificiale principalmente come supporto allo studio, alla revisione del codice e alla risoluzione dei problemi incontrati.
 La fase iniziale della progettazione del gioco, le principali scelte architetturali e le funzioni principali sono state sviluppate manualmente.
 
 Successivamente l'AI è stata utilizzata per:
@@ -14,4 +14,4 @@ Strumenti utilizzati:
 * Claude, utilizzato per la revisione del codice, risolvere chiarimenti su JavaFX
 * Gemini, utilizzato per la parte teorica di JavaFX e di XML
 
-L'utilizzo dell'AI è concentrato sopratutto sulla parte grafica e teorica del progetto, mentre per il contributo alla logica del gioco è stato limitato
+L'utilizzo dell'AI è concentrato soprattutto sulla parte grafica e teorica del progetto, mentre per il contributo alla logica del gioco è stato limitato
