@@ -1,4 +1,4 @@
-#USO DELL'AI
+# USO DELL'AI
 Durante lo sviluppo del progetto sono stati utilizzati i strumenti di intelligenza artificiale principalmente come supporto allo studio, alla revisione del codice e alla risoluzione dei problemi incontrati.
 La fase iniziale della progettazione del gioco, le principali scelte architetturali e le funzioni principali sono state sviluppate manualmente.
 
